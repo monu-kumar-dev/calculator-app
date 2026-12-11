@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main {
+  min-height: 300px;
+  padding: 20px;
+  background-color: #1e293b;
+  border-radius: 10px;
+}
+
+button[type="button"] {
+  margin-top: 8px;
+  color: white;
+  background-color: #334155;
+  border: none;
+  border-radius: 12px;
+  width: 50px;
+  height: 40px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #64748b;
+}
+
+#divide:hover,
+#multiply:hover,
+#subtract:hover,
+#add:hover,
+#equals:hover {
+  background-color: #d97706;
+}
+
+#clear:hover,
+#sign-change:hover,
+#modulus:hover {
+  background-color: #cbd5e1;
+  color: #0f172a;
+}
+
+#zero {
+  width: 105px;
+}
+
+#display {
+  font-size: 28px;
+  color: white;
+  display: flex;
+  justify-content: end;
+}
+
+#clear,
+#sign-change,
+#modulus {
+  background-color: #94a3b8;
+  color: #0f172a;
+}
+
+#divide,
+#multiply,
+#subtract,
+#add,
+#equals {
+  background-color: #f59e0b;
+  color: white;
+}
