@@ -91,3 +91,10 @@ const clearDisplay = () => {
 };
 
 clear.addEventListener("click", clearDisplay);
+
+const changeSign = () => {
+  value = String(Number(value) * -1);
+  display.innerText = value;
+};
+
+signChange.addEventListener("click", changeSign);
