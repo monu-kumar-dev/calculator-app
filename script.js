@@ -31,6 +31,9 @@ let operator = "";
 
 const displayValue = (a) => {
   a.addEventListener("click", () => {
+    if (a === decimal && value.includes(".")) {
+      return;
+    }
     value += a.innerText;
     display.innerText = value;
   });
@@ -93,6 +96,9 @@ const clearDisplay = () => {
 clear.addEventListener("click", clearDisplay);
 
 const changeSign = () => {
+  if (value == "") {
+    return;
+  }
   value = String(Number(value) * -1);
   display.innerText = value;
 };
