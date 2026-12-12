@@ -34,7 +34,12 @@ const displayValue = (a) => {
     if (a === decimal && value.includes(".")) {
       return;
     }
-    value += a.innerText;
+    if (value === "0" && a !== decimal) {
+      value = a.innerText;
+    } else {
+      value += a.innerText;
+    }
+
     display.innerText = value;
   });
 };
@@ -53,6 +58,9 @@ displayValue(decimal);
 
 function selectOperator(a) {
   a.addEventListener("click", () => {
+    if (value === "") {
+      return;
+    }
     prevValue = Number(value) || 0;
     operator = a.innerText;
     value = "";
@@ -67,7 +75,9 @@ selectOperator(modulus);
 
 const performResult = () => {
   let result;
-
+  if (operator === "") {
+    return;
+  }
   if (operator === "+") {
     result = prevValue + Number(value);
   } else if (operator === "-") {
@@ -84,7 +94,7 @@ const performResult = () => {
     result = prevValue % Number(value);
   }
 
-  value = String(result);
+  value = String(Number(result.toFixed(2)));
   display.innerText = value;
 };
 
