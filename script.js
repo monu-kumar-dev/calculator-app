@@ -53,7 +53,7 @@ displayValue(decimal);
 
 function selectOperator(a) {
   a.addEventListener("click", () => {
-    prevValue = Number(value);
+    prevValue = Number(value) || 0;
     operator = a.innerText;
     value = "";
   });
@@ -75,6 +75,10 @@ const performResult = () => {
   } else if (operator === "*") {
     result = prevValue * Number(value);
   } else if (operator === "/") {
+    if (Number(value) === 0) {
+      display.innerText = "Error";
+      return;
+    }
     result = prevValue / Number(value);
   } else if (operator === "%") {
     result = prevValue % Number(value);
