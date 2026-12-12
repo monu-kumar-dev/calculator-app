@@ -62,3 +62,23 @@ selectOperator(multiply);
 selectOperator(divide);
 selectOperator(modulus);
 
+const performResult = () => {
+  let result;
+
+  if (operator === "+") {
+    result = prevValue + Number(value);
+  } else if (operator === "-") {
+    result = prevValue - Number(value);
+  } else if (operator === "*") {
+    result = prevValue * Number(value);
+  } else if (operator === "/") {
+    result = prevValue / Number(value);
+  } else if (operator === "%") {
+    result = prevValue % Number(value);
+  }
+
+  value = String(result);
+  display.innerText = value;
+};
+
+equals.addEventListener("click", performResult);
