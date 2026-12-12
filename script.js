@@ -82,3 +82,12 @@ const performResult = () => {
 };
 
 equals.addEventListener("click", performResult);
+
+const clearDisplay = () => {
+  value = "";
+  prevValue = 0;
+  operator = "";
+  display.innerText = "0";
+};
+
+clear.addEventListener("click", clearDisplay);
