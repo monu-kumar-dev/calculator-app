@@ -47,3 +47,18 @@ displayValue(eight);
 displayValue(nine);
 displayValue(zero);
 displayValue(decimal);
+
+function selectOperator(a) {
+  a.addEventListener("click", () => {
+    prevValue = Number(value);
+    operator = a.innerText;
+    value = "";
+  });
+}
+
+selectOperator(add);
+selectOperator(subtract);
+selectOperator(multiply);
+selectOperator(divide);
+selectOperator(modulus);
+
